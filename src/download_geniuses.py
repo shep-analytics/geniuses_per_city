@@ -38,7 +38,7 @@ def build_genius_query(start_year: int, end_year: int, limit: int, offset: int) 
     return query
 
 
-def fetch_geniuses(batch_size: int = 2000, year_step: int = 25) -> pd.DataFrame:
+def fetch_geniuses(batch_size: int = 2000, year_step: int = 100) -> pd.DataFrame:
     """
     Fetch geniuses from Wikidata in batches over successive birth-year ranges
     and return a DataFrame.

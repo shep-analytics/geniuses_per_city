@@ -1,118 +1,135 @@
-# Genius Hotspots: Where the World Got Clever
+# Which City Had the Most Geniuses per Capita?
 
-_A data-driven tour of history’s most idea-dense cities._
+How does one answer this question?
 
-If you were dropped, blindfolded, into the most idea-dense places in history, there’s a fair chance you would find yourself not in Florence or Athens, but in a chilly Nordic capital in the late 19th century or a small German university town in the age of powdered wigs.
+Certain combinations of place and time feel intuitively dense with brilliance: Florence during the Renaissance, with Michelangelo, Galileo, and Machiavelli; Imperial Vienna with Beethoven, Freud, and Schrödinger. But intuition won't give us a rigorous answer.
 
-Using Wikidata’s global biographical corpus, we sampled over 100,000 notable figures born between 1500 and 2025, filtered for “genius-prone” occupations in science, mathematics, engineering, philosophy, and the arts, and then asked a simple question: in which cities, and in which 25-year periods, did an unusually large share of such people appear, relative to the size of the city?
+**Defining genius.** Wikidata maintains a global biographical corpus of more than 100,000 notable individuals. I pulled everyone tagged with a broad set of “genius-prone” occupations—science, mathematics, engineering, philosophy, history, and a wide swathe of the arts and media: writers, poets, novelists, composers, painters, architects, film directors, actors, and more. I required each person to have at least 10 Wikipedia-language links as a rough notability filter.
 
-We counted distinct individuals per city of birth and 25-year window, estimated the city’s population near the midpoint of that window from historical population records, and ranked city–period pairs by “geniuses per million inhabitants”. Only windows with at least three geniuses and a population above 10,000 made the cut, to avoid rewarding villages that produced a single brilliant outlier.
+For each person, I took their city of birth and assigned them to a 25-year window based on their birth year. Using historical population records from Wikidata, I estimated the city’s population near the midpoint of that window. I then ranked city–period pairs by geniuses per million inhabitants. To avoid rewarding villages that produced a single brilliant outlier, only windows with at least three geniuses and a population above 10,000 made the cut.
 
-The results are both intuitive and surprising.
+In principle, the analysis considers births from antiquity to the present. In practice, the data becomes meaningfully dense from the mid-sixteenth century onward, with the strongest coverage between about 1550 and the late twentieth century.
 
-## Nordic lightning: Helsinki’s improbable golden age
+## The Winner: Rome, 1600–1624
 
-The single most “genius-dense” window in the dataset is not Paris in the Belle Époque, nor Vienna in the age of Freud and Mahler, but Helsinki between 1875 and 1899. With roughly 23,000 inhabitants at the midpoint of that window, the Finnish capital produced a dozen individuals who clear our notability and occupation filters, yielding an estimated 522 geniuses per million inhabitants. Among them are figures like Artturi Ilmari Virtanen, a chemist and biochemist who helped push Finnish science onto the international stage, theoretical physicist Gunnar Nordström, and military officer and writer Erik Heinrichs – a cluster of scientific and strategic talent impressive for what was then a small, peripheral city.
+The most genius-dense window in the dataset belongs to Rome in the early seventeenth century. With an estimated 17,000 inhabitants, the city produces 21 individuals who clear the notability and occupation filters—roughly 1,235 geniuses per million inhabitants.
 
-This is, on the face of it, absurdly high. But it captures something real about peripheral capitals in the late 19th century: the combination of nation-building, modern universities, and a cultural project of “catching up” with older European centres. Helsinki, then a relatively small city within the Russian Empire, was a staging ground for Finnish literature, science, and national identity. A handful of very prominent figures loom large in international reference data, and in a small population their weight is magnified.
+This is Baroque Rome at full tilt: the Rome of Caravaggio and Bernini, of Counter-Reformation patronage and papal commissions, when artists, architects, and composers flocked to the city and worked at a scale unmatched elsewhere in Europe. A relatively modest urban population combined with a concentrated elite of painters, sculptors, architects, and churchmen yields an astonishing per-capita figure.
 
-## Hanover, Göttingen, and the German engine of ideas
+Rome’s earlier windows also rank highly. The 1575–1599 period appears in the top ten, and even 1550–1574 is not far behind. For several generations, if you wanted to maximize your chances of bumping into a future art-history textbook, Rome was a remarkably good bet.
 
-Two of the top five slots go not to Berlin or Vienna, but to Hanover and Göttingen in the mid-18th century. Between 1750 and 1774, Hanover’s population barely scrapes past 10,000, yet the city generates enough notable scientists, mathematicians, and intellectuals to reach an estimated 505 geniuses per million people. One of the most visible is Friedrich Schlegel, the Romantic critic and philosopher whose work helped define an entire literary movement. Göttingen, a university town whose name is synonymous with 19th-century mathematics, appears twice near the top of the table: once in the 1750–1774 window, when writers and intellectuals such as Caroline Schelling and Therese Huber were active, and again in the first quarter of the 19th century, when chemist Robert Bunsen (of laboratory-burner fame) and biblical scholar Heinrich Ewald underline the town’s role as a scientific powerhouse.
+## The Dutch Golden Age: Haarlem and Delft
 
-Göttingen’s story is the classic “small university town, large intellectual footprint”. The university, founded in 1737, quickly became a magnet for talent, especially in mathematics and physics. A small catchment area and a tight cluster of globally significant figures — some of whom, admittedly, did their most important work elsewhere — create the statistical illusion of a city that is almost unnaturally productive.
+If Rome dominates Catholic Europe, the Dutch Golden Age dominates the Protestant north. Haarlem and Delft both place in the top five, with the 1600–1624 window for Haarlem yielding 17 geniuses at a population of about 17,400, and Delft producing 10 at around 12,850 inhabitants.
 
-## The American upstarts: Boston, Philadelphia, and the Midwest
+Haarlem’s high ranking reflects its role as a centre for painting and printing. This is the city of Frans Hals and a school of portraiture and genre painting that helped define Dutch art, alongside printers, engravers, and other artisans who now show up as “visual artists” or “writers” in Wikidata. Delft’s story is similar but smaller and more intense: the town of Vermeer and a cluster of artisans and engineers supported by a prosperous merchant republic.
 
-America’s appearance in the rankings is dominated not by New York or San Francisco, but by more modest cities at their intellectual coming-of-age.
+Per capita, these places look almost implausibly productive. A handful of world-class artists in a town of 15,000–20,000 people makes for a very high density of genius.
 
-Boston, in the 1800–1824 window, scores just under 474 geniuses per million. This is the era of early American higher education, Calvinist seriousness, and republican ambition. It is also the city of Edgar Allan Poe and Ralph Waldo Emerson – the former a poet and short-story writer who reshaped horror and detective fiction, the latter an essayist and philosopher who helped define American transcendentalism. The population is still small, but the city is already punching far above its weight in politics, letters, and the sciences.
+## Helsinki, Los Angeles, and the Modern Burst
 
-Philadelphia appears in the broader top tier (just outside the top five) in the last quarter of the 18th century, reflecting its role as the intellectual and political hub of the early United States. Its high-scoring window contains people like naturalist Thomas Say – sometimes called the father of American entomology – and educator Thomas Hopkins Gallaudet, a pioneer in teaching the deaf.
+The broadened dataset still gives Helsinki a starring role. In the 1875–1899 window, a city of roughly 23,000 inhabitants generates 25 notable figures across science, letters, and the arts—about 1,087 geniuses per million. This is late-nineteenth-century Helsinki as a capital in waiting: a small city inside the Russian Empire, undergoing a national cultural awakening, establishing universities and scientific societies, and exporting an impressive share of its talent.
 
-Perhaps more surprising is the repeated appearance of Ann Arbor and Oak Park in the early 20th century. Ann Arbor, home to the University of Michigan, posts two very strong windows in the 1900–1924 and 1925–1949 periods, featuring thinkers such as political scientist Kenneth Waltz, art critic and philosopher Arthur Danto, economist Michael Porter, philosopher Alvin Plantinga, and economist-historian Deirdre McCloskey. Oak Park, a suburb of Chicago, shows up in the interwar years with a roster that includes writer Richard Bach, physicist John Robert Schrieffer, and novelist Carol Shields. Here the pattern is familiar: relatively small towns grafted onto large university systems or metropolitan regions can generate a disproportionate share of high-achieving individuals, especially when the surrounding rural population remains large.
+In the twentieth century, a very different kind of genius cluster appears: the rise of the entertainment industry. Los Angeles between 1925 and 1949 posts 242 geniuses at a population of about 319,000, for roughly 758 per million. Once film directors, screenwriters, actors, composers, and other cultural workers are included, LA looks like exactly what it became: the global factory of twentieth-century visual storytelling.
 
-## Who is missing? The great metropolises
+Other American outliers dot the rankings. Oak Park (a Chicago suburb) in the interwar period, Santa Monica and Irvine in the postwar decades, and university-adjacent towns like Ann Arbor all show up with striking per-capita scores. So do Midwestern industrial cities such as Gary and Tulsa when their population was still relatively modest but their industrial and educational institutions were already attracting ambitious migrants.
 
-The experiment is deliberately per-capita. Paris, London, New York, and Shanghai produce vast numbers of notable figures, but they also harbor millions of people. A city that yields 500 geniuses from a population of five million looks, on a per-capita basis, less “intense” than a university town that produces a dozen from 20,000 inhabitants.
+## The American and Nordic Stories
 
-As a result, many of the canonical “cities of genius” — Renaissance Florence, classical Athens, imperial Rome — are either missing or far down the list. Partly this is a data problem: pre-modern records are patchy, and Wikidata is heavily biased toward the last few centuries and toward Europe and North America. But partly it reflects a genuine structural change: the invention of the modern research university and the nation-state’s investment in education created dense pockets of human capital in places that would have baffled a 19th-century grand tourist.
+The broader pattern for the United States and the Nordics is familiar but sharper with a wider definition of genius.
 
-## Biases, blind spots, and caveats
+**Boston, 1800–1824** now ranks even higher than before, with 22 geniuses at around 33,800 inhabitants—about 651 per million. This is the city of Edgar Allan Poe and Ralph Waldo Emerson, but also of a wider circle of ministers, essayists, historians, and early scientists who helped build American intellectual life on top of Puritan seriousness and republican ambition.
+
+**Helsinki, 1850–1874**, already strong in the narrower analysis, remains a standout as the city gears up for its 1875–1899 peak. Across those two windows, a relatively small Nordic capital punches far above its weight in science, literature, music, and public life.
+
+On the Nordic frontier, even tiny **Tórshavn** in the Faroe Islands shows up in the late twentieth century once the combination of a literate, highly educated population and stronger national cultural institutions produces a cluster of writers and artists large enough to clear the filters.
+
+## The Missing Metropolises
+
+Where are Paris, London, New York, and Shanghai? The experiment is deliberately per capita. A city that yields 500 geniuses from a population of five million looks less “intense” than a university town that produces a dozen from 20,000. The great metropolises are prolific in absolute terms but diluted by sheer scale.
+
+They do appear in the rankings—Berlin and Amsterdam have several strong windows, and Paris’s central arrondissements look impressive once you isolate them—but they are surrounded by much smaller places whose institutions were unusually productive for a generation or two.
+
+## Biases and Blind Spots
 
 This is a rough-and-ready experiment, not a definitive atlas of human achievement. Its limitations are substantial:
 
-- The definition of “genius” is operational rather than philosophical. We rely on people tagged in Wikidata with certain occupations and a minimum number of Wikipedia sitelinks. That excludes many domains (sport, politics, entrepreneurship) and reflects the editorial biases of Wikipedia as much as any objective measure of accomplishment.
-- Birthplace is a crude proxy for where creative work actually happened. Many of the figures counted for Göttingen or Ann Arbor did their most important work in Berlin, Paris, London, or elsewhere; we are effectively mapping where the world’s geniuses _came from_, not where they _worked_.
-- Historical population estimates are incomplete and noisy, especially before 1800 and outside Europe. For many cities, the “nearest population” to a given window midpoint may be decades away. That introduces both smoothing and distortion.
-- Wikidata’s coverage is uneven. European and North American figures are far better represented than those from much of Asia, Africa, and Latin America, particularly before the 20th century. Per-capita genius density in, say, Qing-era China is almost certainly underestimated.
-- The per-capita metric itself can be extreme for small cities. We require at least three geniuses and 10,000 inhabitants per city-window, but a handful of very notable individuals can still drive a city to the top of the table.
+**Operational, not philosophical.** “Genius” here means someone tagged in Wikidata with certain occupations and at least 10 Wikipedia sitelinks. That excludes entire domains—sport, politics, entrepreneurship—and reflects Wikipedia’s editorial biases as much as any objective measure of accomplishment.
 
-## What the map really shows
+**Birthplace ≠ workplace.** Many figures counted for Rome, Haarlem, Göttingen, or Ann Arbor did their most important work in Paris, London, or New York. We’re mapping where geniuses *came from*, not where they *worked*.
 
-With those caveats in mind, what does shine through the noise is the geography of institutions: universities, capitals, and cultural hubs. High genius-per-million windows tend to cluster in:
+**Noisy population data.** Historical population estimates are incomplete, especially before 1800 and outside Europe. The “nearest population” to a given window midpoint may be decades away, and some cities have only a handful of usable data points.
 
-- Small but globally connected university towns (Göttingen, Ann Arbor).
-- Emerging national capitals undergoing a burst of educational and cultural investment (Helsinki, Boston).
-- Suburban satellites of major metropolitan regions that host elite schools or affluent, educated populations (Oak Park).
+**Uneven coverage.** European and North American figures are far better represented than those from Asia, Africa, and Latin America—particularly before the twentieth century. Genius density in, say, Qing-era China or Mughal India is almost certainly underestimated.
 
-The experiment tells us less about timeless “national character” and more about how quickly institutions can turn a modest town into an intellectual hotspot – at least for a generation or two.
+**Small-city volatility.** The per-capita metric can be extreme. A handful of very notable individuals can drive a small city to the top of the table. We mitigate this by requiring at least three geniuses and a minimum population, but the volatility never entirely disappears.
 
-If you were planning a grand tour of genius, you might still start with Paris and Florence. But if your goal were to maximize the chance that your neighbours were quietly reshaping science, mathematics, or literature, you could do worse than a small, slightly obscure university town, sometime around the moment when your country’s policymakers decided that education was the key to national power.
+## What the Data Actually Shows
 
-## The full top 50 list
+With those caveats in mind, what shines through the noise is the geography of institutions. High genius-per-million windows tend to cluster in three kinds of places:
 
-For readers who want the raw ranking, here are the top 50 city–25-year-window pairs by estimated geniuses per million inhabitants from 1500–2025:
+- **Small but globally connected university towns** (Göttingen, Ann Arbor)
+- **Emerging national capitals investing heavily in culture and education** (Rome, Helsinki, Boston)
+- **Suburban satellites of major metros** that host elite schools, creative industries, or affluent, educated populations (Oak Park, Neuilly-sur-Seine, Santa Monica, Irvine)
 
-| Rank | City | Country | Window | Geniuses | Population (est.) | Geniuses per million |
-|---|---|---|---|---|---|---|
-| 1 | Helsinki | Finland | 1875-1899 | 12 | 23000 | 521.7 |
-| 2 | Hanover | Germany | 1750-1774 | 6 | 11874 | 505.3 |
-| 3 | Göttingen | Germany | 1750-1774 | 5 | 10396 | 481.0 |
-| 4 | Boston | United States | 1800-1824 | 16 | 33787 | 473.6 |
-| 5 | Ann Arbor | United States | 1900-1924 | 6 | 14817 | 404.9 |
-| 6 | Göttingen | Germany | 1800-1824 | 4 | 10396 | 384.8 |
-| 7 | Oak Park | United States | 1925-1949 | 7 | 19444 | 360.0 |
-| 8 | Ann Arbor | United States | 1925-1949 | 5 | 14817 | 337.5 |
-| 9 | Philadelphia | United States | 1775-1799 | 9 | 28522 | 315.5 |
-| 10 | Göttingen | Germany | 1775-1799 | 3 | 10396 | 288.6 |
-| 11 | Boston | United States | 1700-1724 | 3 | 10567 | 283.9 |
-| 12 | Beaconsfield | United Kingdom | 1925-1949 | 3 | 10679 | 280.9 |
-| 13 | Reykjavík | Iceland | 1950-1974 | 20 | 72407 | 276.2 |
-| 14 | Albuquerque | United States | 1925-1949 | 3 | 11020 | 272.2 |
-| 15 | Cambridge | United Kingdom | 1875-1899 | 10 | 36983 | 270.4 |
-| 16 | Zurich | Switzerland | 1700-1724 | 3 | 11110 | 270.0 |
-| 17 | Berlin | Germany | 1700-1724 | 5 | 19000 | 263.2 |
-| 18 | Hanover | Germany | 1850-1874 | 6 | 23761 | 252.5 |
-| 19 | 8th arrondissement of Paris | France | 1875-1899 | 10 | 40849 | 244.8 |
-| 20 | Mannheim | Germany | 1825-1849 | 6 | 25353 | 236.7 |
-| 21 | Basel | Switzerland | 1900-1924 | 7 | 29698 | 235.7 |
-| 22 | Stanford | United States | 1950-1974 | 3 | 13315 | 225.3 |
-| 23 | Jerusalem | Palestine | 1925-1949 | 20 | 90451 | 221.1 |
-| 24 | Magdeburg | Germany | 1825-1849 | 5 | 22676 | 220.5 |
-| 25 | North Adams | United States | 1925-1949 | 3 | 13708 | 218.9 |
-| 26 | Boston | United States | 1775-1799 | 4 | 18320 | 218.3 |
-| 27 | Boston | United States | 1825-1849 | 20 | 93383 | 214.2 |
-| 28 | Mineola | United States | 1950-1974 | 4 | 18799 | 212.8 |
-| 29 | Hanover | Germany | 1875-1899 | 5 | 23761 | 210.4 |
-| 30 | Neuilly-sur-Seine | France | 1925-1949 | 13 | 62346 | 208.5 |
-| 31 | Yerevan | Armenia | 1900-1924 | 6 | 29006 | 206.9 |
-| 32 | Luxembourg | Luxembourg | 1800-1824 | 3 | 15091 | 198.8 |
-| 33 | Bellshill | United Kingdom | 1950-1974 | 4 | 20290 | 197.1 |
-| 34 | Rakvere | Estonia | 1925-1949 | 3 | 15264 | 196.5 |
-| 35 | 8th arrondissement of Paris | France | 1900-1924 | 8 | 40849 | 195.8 |
-| 36 | San Francisco | United States | 1850-1874 | 11 | 56802 | 193.7 |
-| 37 | Boston | United States | 1750-1774 | 3 | 15520 | 193.3 |
-| 38 | Bern | Switzerland | 1725-1749 | 3 | 15932 | 188.3 |
-| 39 | Shusha | Azerbaijan | 1850-1874 | 5 | 26806 | 186.5 |
-| 40 | Petah Tikva | Israel | 1925-1949 | 4 | 21879 | 182.8 |
-| 41 | 6th arrondissement of Paris | France | 1900-1924 | 8 | 43976 | 181.9 |
-| 42 | Bogotá | Colombia | 1825-1849 | 5 | 28341 | 176.4 |
-| 43 | Helsinki | Finland | 1850-1874 | 4 | 23000 | 173.9 |
-| 44 | Cologne | Germany | 1850-1874 | 7 | 40400 | 173.3 |
-| 45 | Viljandi | Estonia | 1950-1974 | 3 | 17473 | 171.7 |
-| 46 | Hradec Králové | Czech Republic | 1925-1949 | 3 | 17819 | 168.4 |
-| 47 | Hanover | Germany | 1825-1849 | 4 | 23761 | 168.3 |
-| 48 | Erfurt | Germany | 1850-1874 | 3 | 18154 | 165.3 |
-| 49 | Tulsa | United States | 1900-1924 | 3 | 18182 | 165.0 |
-| 50 | Ljubljana | Slovenia | 1875-1899 | 5 | 30506 | 163.9 |
+The lesson is less about timeless “national character” and more about infrastructure. Give a modest town a university, a patronage system, or a fast-growing creative industry, and for a few decades its per-capita output of future biographical encyclopaedia entries can rival that of the great capitals.
+
+---
+
+## The Top 50
+
+Here are the top 50 city–25-year-window pairs by estimated geniuses per million inhabitants:
+
+| Rank | City | Country | Window | Geniuses | Pop. (est.) | Per Million |
+|---:|---|---|---|---:|---:|---:|
+| 1 | Rome | Italy | 1600–1624 | 21 | 17,000 | 1235.3 |
+| 2 | Helsinki | Finland | 1875–1899 | 25 | 23,000 | 1087.0 |
+| 3 | Haarlem | Netherlands | 1600–1624 | 17 | 17,438 | 974.9 |
+| 4 | Delft | Netherlands | 1600–1624 | 10 | 12,850 | 778.2 |
+| 5 | Los Angeles | United States | 1925–1949 | 242 | 319,198 | 758.2 |
+| 6 | Hedvig Eleonora parish | Sweden | 1875–1899 | 8 | 10,945 | 730.9 |
+| 7 | Haarlem | Netherlands | 1575–1599 | 12 | 17,438 | 688.2 |
+| 8 | Boston | United States | 1800–1824 | 22 | 33,787 | 651.1 |
+| 9 | Rome | Italy | 1575–1599 | 11 | 17,000 | 647.1 |
+| 10 | Oak Park | United States | 1925–1949 | 12 | 19,444 | 617.2 |
+| 11 | Dallas | United States | 1925–1949 | 26 | 42,639 | 609.8 |
+| 12 | Helsinki | Finland | 1850–1874 | 14 | 23,000 | 608.7 |
+| 13 | Reykjavík | Iceland | 1950–1974 | 44 | 72,407 | 607.7 |
+| 14 | Tulsa | United States | 1900–1924 | 11 | 18,182 | 605.0 |
+| 15 | Rome | Italy | 1550–1574 | 10 | 17,000 | 588.2 |
+| 16 | Haarlem | Netherlands | 1625–1649 | 10 | 17,438 | 573.5 |
+| 17 | Gary | United States | 1925–1949 | 9 | 15,802 | 569.5 |
+| 18 | 8th arrondissement of Paris | France | 1875–1899 | 23 | 40,849 | 563.0 |
+| 19 | Stepney | United Kingdom | 1925–1949 | 9 | 16,238 | 554.3 |
+| 20 | Mount Kisco | United States | 1950–1974 | 6 | 10,877 | 551.6 |
+| 21 | Hanover | Germany | 1875–1899 | 13 | 23,761 | 547.1 |
+| 22 | San Francisco | United States | 1850–1874 | 31 | 56,802 | 545.8 |
+| 23 | Ann Arbor | United States | 1925–1949 | 8 | 14,817 | 539.9 |
+| 24 | Ann Arbor | United States | 1900–1924 | 8 | 14,817 | 539.9 |
+| 25 | Santa Monica | United States | 1950–1974 | 44 | 83,249 | 528.5 |
+| 26 | Yerevan | Armenia | 1900–1924 | 15 | 29,006 | 517.1 |
+| 27 | Los Angeles | United States | 1875–1899 | 26 | 50,395 | 515.9 |
+| 28 | Hanover | Germany | 1750–1774 | 6 | 11,874 | 505.3 |
+| 29 | Neuilly-sur-Seine | France | 1925–1949 | 31 | 62,346 | 497.2 |
+| 30 | Philadelphia | United States | 1775–1799 | 14 | 28,522 | 490.8 |
+| 31 | Tórshavn | Faroe Islands | 1975–1999 | 6 | 12,461 | 481.5 |
+| 32 | Göttingen | Germany | 1750–1774 | 5 | 10,396 | 481.0 |
+| 33 | Göttingen | Germany | 1800–1824 | 5 | 10,396 | 481.0 |
+| 34 | Berlin | Germany | 1700–1724 | 9 | 19,000 | 473.7 |
+| 35 | Cologne | Germany | 1875–1899 | 19 | 40,400 | 470.3 |
+| 36 | Zurich | Switzerland | 1875–1899 | 13 | 27,644 | 470.3 |
+| 37 | Hanover | Germany | 1850–1874 | 11 | 23,761 | 462.9 |
+| 38 | Shusha | Azerbaijan | 1900–1924 | 12 | 26,806 | 447.7 |
+| 39 | Englewood | United States | 1950–1974 | 12 | 27,147 | 442.0 |
+| 40 | Mannheim | Germany | 1825–1849 | 11 | 25,353 | 433.9 |
+| 41 | West Chester | United States | 1975–1999 | 8 | 18,461 | 433.3 |
+| 42 | Neuilly-sur-Seine | France | 1950–1974 | 27 | 62,346 | 433.1 |
+| 43 | Glen Rock | United States | 1975–1999 | 5 | 11,601 | 431.0 |
+| 44 | 8th arrondissement of Paris | France | 1900–1924 | 17 | 40,849 | 416.2 |
+| 45 | Jerusalem | Palestine | 1925–1949 | 37 | 90,451 | 409.1 |
+| 46 | Amsterdam | Netherlands | 1625–1649 | 22 | 54,000 | 407.4 |
+| 47 | Amsterdam | Netherlands | 1575–1599 | 22 | 54,000 | 407.4 |
+| 48 | Haarlem | Netherlands | 1550–1574 | 7 | 17,438 | 401.4 |
+| 49 | Benton Harbor | United States | 1925–1949 | 4 | 10,038 | 398.5 |
+| 50 | Irvine | United States | 1950–1974 | 4 | 10,081 | 396.8 |
+
